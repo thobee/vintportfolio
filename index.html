@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mubarak Oyewole – Personal Website</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f5f5f5;
+        color: #333;
+      }
+      header {
+        background: #0d6efd;
+        color: white;
+        padding: 20px;
+        position: sticky;
+        top: 0;
+      }
+      header h1 {
+        margin: 0;
+      }
+      nav {
+        background: #333;
+        text-align: center;
+        position: sticky;
+        top: 70px;
+        z-index: 100;
+        padding: 5px 0;
+      }
+      nav a {
+        color: white;
+        display: inline-block;
+        padding: 10px 15px;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+        margin: 0 5px;
+        border-radius: 4px;
+      }
+      nav a:hover {
+        background: #0d6efd;
+      }
+      nav a.active {
+        background: #0d6efd;
+      }
+      
+        nav a {
+          flex: 0 0 auto;
+          font-size: 0.9em;
+          padding: 8px 12px;
+        }
+    
+      section {
+        max-width: 900px;
+        margin: auto;
+        padding: 40px 20px;
+        background: white;
+        margin-top: 20px;
+        border-radius: 8px;
+      }
+      h2 {
+        color: #0d6efd;
+        margin-bottom: 15px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      .skills li,
+      .experience li,
+      .education li,
+      .portfolio li {
+        margin-bottom: 8px;
+      }
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 10px;
+      }
+      .gallery img {
+        width: 100%;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      form input,
+      form textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      form button {
+        background: #0d6efd;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #333;
+        color: white;
+        margin-top: 30px;
+      }
+      .modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.8);
+        justify-content: center;
+        align-items: center;
+      }
+      .modal.open {
+        display: flex;
+      }
+      .modal img {
+        max-height: 80vh;
+        border-radius: 10px;
+      }
+      .modal button {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        background: white;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Mubarak Oyewole</h1>
+      <p>Full Stack Web Developer</p>
+    </header>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Highly motivated Full Stack Developer with 2+ years experience building
+        user‑friendly websites and applications. I write clean, efficient code
+        and enjoy solving problems with modern web technologies. Passionate
+        about creating solutions that align with real client needs and deliver
+        solid user experience.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5, CSS3</li>
+        <li>JavaScript, React</li>
+        <li>Node.js, Express.js, MongoDB</li>
+        <li>UI/UX basics, Figma</li>
+        <li>Git & Collaboration</li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul>
+        <li>
+          <strong>Full Stack Web Developer – Notzero Technology Limited</strong>
+          (2024 – Present)<br />Built responsive web apps with React, Node.js,
+          and MongoDB. Collaborated across teams and maintained deployed
+          software.
+        </li>
+        <li>
+          <strong
+            >Graphic Designer – Balance Information Technology Ltd
+            (NYSC)</strong
+          >
+          (2024 – 2025)<br />Designed logos, brochures and marketing materials;
+          created UI/UX assets for web apps.
+        </li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education & Certifications</h2>
+      <ul>
+        <li>B.Sc. Computer Science – Sokoto State University (2023)</li>
+        <li>NYSC (2025)</li>
+        <li>SQI College of ICT – Software Engineering (2025)</li>
+        <li>WAEC – GDSS (2012)</li>
+      </ul>
+    </section>
+
+    <section id="portfolio"> 
+      <h2>Portfolio</h2>
+      <ul>
+        <li>E commerce App – React + Node.js + MongoDB</li>
+        <li>Real Estate Website : HTML/CSS/JS with property cards</li>
+        <li>Vintage Brand Landing Page</li>
+      </ul>
+    </section>
+
+    <section id="gallery">
+      <h2>Photo Gallery</h2>
+      <div class="gallery">
+        <img src="gallery1.jpg" alt="Mubarak" class="gallery-img" />
+        <img src="gallery2.jpg" alt="Friends" class="gallery-img" />
+        <img src="gallery3.jpg" alt="Mubarak" class="gallery-img" />
+        <img src="gallery4.jpg" alt="Friends" class="gallery-img" />
+        <img src="gallery5.jpg" alt="Mubarak" class="gallery-img" />
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:oyestobi@gmail.com">oyestobi@gmail.com</a></p>
+      <p>Phone: <a href="tel:+2348102877413">+234 810 287 7413</a></p>
+      <p>Location: ibadan,Oyo State, Nigeria</p>
+    </section>
+
+    <div id="imgModal" class="modal">
+      <button id="closeModal">Close</button>
+      <img id="modalImg" src="" alt="Preview" />
+    </div>
+
+    <script>
+     
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll("nav a");
+
+      window.addEventListener("scroll", () => {
+        let current = "";
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.clientHeight;
+          if (pageYOffset >= sectionTop - sectionHeight / 3) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href").substring(1) === current) {
+            link.classList.add("active");
+          }
+        });
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+      const modal = document.getElementById("imgModal");
+      const modalImg = document.getElementById("modalImg");
+      const closeModal = document.getElementById("closeModal");
+      document.querySelectorAll(".gallery-img").forEach((img) => {
+        img.addEventListener("click", () => {
+          modalImg.src = img.src;
+          modal.classList.add("open");
+        });
+      });
+      closeModal.addEventListener("click", () =>
+        modal.classList.remove("open")
+      );
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.remove("open");
+      });
+    </script>
+  </body>
+</html>
